@@ -2,7 +2,7 @@
 <html lang="en"><meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noimageindex,nosnippet">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aub2GKHPR8vwpCMdGueoESGscNgaSAsF8Q6/fEXHZ/U=' 'sha256-YCremmLqOE2SRawiYp/q+VAh7jgbgl/OnNhoMcU7qfY=' 'sha256-42RIcTk4deQ6ExEc6w5G4Gu/P05CxLJLzAI11ItnQYE=' 'sha256-dCvTJRawZZyZnl+RhA3BbL/A/uMpNzi24T4Nzzru08Y=' 'sha256-8nIaN2rRmSWPIEMfT1uvzmXgF+kOcrGVVORhYI0mne4=' 'sha256-s32A9T/lzDV4xRjsh5sN+VdLxgtJJem3T5pp3rpbcBg='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gather — Event planning</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aub2GKHPR8vwpCMdGueoESGscNgaSAsF8Q6/fEXHZ/U=' 'sha256-YCremmLqOE2SRawiYp/q+VAh7jgbgl/OnNhoMcU7qfY=' 'sha256-bfDHo5MwpIpG+Z9DmPOff1usTzB9gDHjUH1BGuRgA2U=' 'sha256-dCvTJRawZZyZnl+RhA3BbL/A/uMpNzi24T4Nzzru08Y=' 'sha256-8nIaN2rRmSWPIEMfT1uvzmXgF+kOcrGVVORhYI0mne4=' 'sha256-s32A9T/lzDV4xRjsh5sN+VdLxgtJJem3T5pp3rpbcBg='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gather — Event planning</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:#0c0a11;color:#faf8ff;font:15px Arial,sans-serif}body{margin:0;overflow-x:hidden}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{border:none;background:none}a,button{transition:.25s}a:hover,button:hover{color:#dbbdff;transform:translateY(-2px)}
 header,nav,.controls,footer,.brand,.cta,.actions{display:flex;align-items:center}header,footer{width:min(90%,1180px);margin:auto;justify-content:space-between;height:84px}nav{gap:32px;font-size:14px;color:#d4cedd}.brand{font-size:25px;letter-spacing:-1.1px;font-weight:600;gap:9px}.brand svg{width:32px;fill:#cfb3ff}.cta{background:#f7f4ff;color:#181322;padding:13px 21px;border-radius:30px;gap:14px;font-weight:500;justify-content:center}.cta:hover{background:#dfccff;color:#120c1d;box-shadow:0 0 28px #bc92ff42}nav .cta{padding:10px 17px}
@@ -71,7 +71,7 @@ header nav{gap:20px}header .botanical{width:min(51vw,550px)}header .botanical>a{
 <div class="kicker"><b>✦</b> Wedding planning by Gather</div>
 <h1>Picture your<br><em>wedding day.</em></h1>
 <p>See your venue in 3D, find a seat for every guest and give your team a plan for the day.</p>
-<div class="actions"><a class="cta" href="#previews">Explore the venue <span>↓</span></a><button id="watch">▷ &nbsp; Watch the tour</button></div></div>
+<div class="actions"><a class="cta" href="#previews">Explore the venue <span>↓</span></a><button id="watch">▶ &nbsp; Watch the tour</button></div></div>
 
 <style>
 #previews{background:radial-gradient(ellipse at center,#301f48,transparent 73%);padding:38px 0 76px;width:min(1100px,94%);margin:auto}
@@ -95,11 +95,11 @@ header nav{gap:20px}header .botanical{width:min(51vw,550px)}header .botanical>a{
 @media(max-width:650px){#choices button{padding:10px 12px;font-size:13px}#caption{font-size:14px}#previews{padding-bottom:24px}#viewer .switch{gap:5px}#shot{padding:3px}}
 </style>
 <section id="previews" aria-label="Product previews">
-<div class="kicker">✦ &nbsp; Inside Gather</div><h2>Start with <em>the room.</em></h2><p>See how the tables fit around the aisle. Then explore seating, meals and guest arrivals.</p>
+<div class="kicker">✦ &nbsp; Inside Gather</div><h2>Start with <em>the room.</em></h2><p>Choose a feature below to see it in Gather. Tap the image for a closer look.</p>
 <div id="choices" class="botanical" role="group" aria-label="Product previews"></div>
 <button id="shot" aria-label="Enlarge preview"><img draggable="false" decoding="async" alt="" loading="lazy"></button>
 <div class="switch"><button aria-label="Previous preview" data-step="-1">←</button><div id="caption" aria-live="polite"></div><button aria-label="Next preview" data-step="1">→</button></div>
-<button id="zoom">View full size ↗</button>
+<button id="zoom">Enlarge preview ⤢</button>
 <dialog id="viewer" aria-label="Expanded product preview"><img draggable="false" decoding="async" id="large" alt="" draggable="false"><div class="switch"><strong aria-live="polite"></strong><button aria-label="Previous preview" data-step="-1">←</button><button aria-label="Next preview" data-step="1">→</button><button id="dismiss" aria-label="Close preview">×</button></div></dialog>
 </section>
 <div id="walk"><div class="tourIntro"><div class="kicker">✦ &nbsp; Wedding highlights</div><h2>From floor plan to <em>finished room.</em></h2><p>See the layout, invitation and finished room in 25 seconds. Tap a scene to jump ahead.</p></div><div class="chapters botanical" role="group" aria-label="Video chapters"><button class="active" aria-pressed="true" data-t="0"><span class="name">Overview</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="3"><span class="name">Floor plan</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="9"><span class="name">Invitations</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="15"><span class="name">3D tour</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="22"><span class="name">Final view</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button></div><figure id="demo"><div class="controls"><i class="dot"></i><span>Leila &amp; Sam<span class="wedding">’s Wedding</span></span> <span class="label" style="color:#b3a9c3"> / &nbsp; Wedding highlights</span><time>0:00 / 0:25</time><button id="play" aria-label="Pause">Ⅱ</button><button id="expand" aria-label="Fullscreen">⛶</button></div>
@@ -420,7 +420,7 @@ document.addEventListener('pointermove',e=>{
  sparkle(prevX+6,prevY+10,palette(e.target),Math.random()*6.28,8+Math.random()*19,false)
 },{passive:true});
 document.addEventListener('pointerdown',e=>{
- if(e.button!==0)return;
+ if(e.button!==0||!e.target.closest('a,button,input'))return;
  const colors=palette(e.target),x=e.clientX,y=e.clientY;
  if(motion.matches||lite){add('ring',x,y,colors[0],32,[{opacity:.85},{opacity:0}],160);return}
  for(let i=0;i<2;i++)add('ring',x,y,colors[i],80,[{transform:'scale(.08)',opacity:1},{transform:'scale('+(i?.83:1.45)+')',opacity:0}],i?510:720);
@@ -612,4 +612,57 @@ video:not([src]){visibility:hidden}
 @media(max-height:500px){#choices.botanical{grid-template-columns:repeat(6,minmax(0,1fr));padding:0}#choices.botanical button{font-size:12px}#shot img{max-height:calc(var(--view) - 148px)}}
 @supports not (aspect-ratio:1){#demo .screen{height:60vw}#shot img{height:52vw}}
 </style>
-<style>#demo video[src]{background:#17121d}#shot img{display:block}#demo .screen{background-size:contain}</style></html>
+<style>#demo video[src]{background:#17121d}#shot img{display:block}#demo .screen{background-size:contain}</style><style>
+/* Keep navigation and controls identifiable without hover. */
+body :is(a,button,input),body :is(a,button) *{cursor:pointer}
+body #shot,body #shot *{cursor:zoom-in}
+body :is(a,button,input):focus-visible{outline:3px solid #8effec;outline-offset:3px}
+header nav>a:not(.cta),footer a,.people address a{text-decoration:underline;text-decoration-color:#ccafe4;text-underline-offset:4px}
+#watch,#zoom,.switch button,.controls button,.contactLinks a:not(:first-child),.plans article:not(:nth-child(2)) a{
+ border:1px solid #b99ed692;background:#30273e;color:#faf5ff;border-radius:26px
+}
+#watch,#zoom{min-height:44px;padding:0 17px;font-size:14px}
+#zoom{margin-top:18px}
+.controls button{width:44px;height:44px;flex-shrink:0;border-radius:50%;background:#473958;border-color:#c7abe29e}
+.controls{gap:7px}
+#shot{border-color:#c8aadf99}
+#choices.botanical .name,#walk .chapters .name,header .botanical .name{
+ display:flex;align-items:center;justify-content:center;width:calc(100% - 7px);min-height:34px;
+ padding:0 3px;border-radius:20px;border:1px solid #9883af98;background:#292235;
+ color:#f5efff;transition:background .2s,color .2s,border-color .2s
+}
+header .botanical .name{min-height:30px;font-size:13px}
+header .botanical>a,#choices.botanical button,#walk .chapters button{padding-top:3px}
+header .botanical a[aria-current] .name,#choices.botanical button[aria-pressed=true] .name,#walk .chapters button.active .name{
+ background:#e5d1fc;border-color:#f3e6ff;color:#21152c;font-weight:600;transform:none
+}
+.botanical svg{height:20px}
+#choices.botanical,#walk .chapters{padding-block:4px}
+@media(hover:hover){
+ body .botanical :is(a,button):hover .name,#choices.botanical button:hover .name,#walk .chapters button:hover .name,
+ body #watch:hover,body #zoom:hover,.controls button:hover,.switch button:hover,.contactLinks a:hover,.plans article a:hover{
+ background:#fae2bd;border-color:#ffefd7;color:#291827;transform:translateY(-1px)
+ }
+}
+body :is(a,button):active{filter:brightness(1.2)}
+@media(max-width:760px){
+ #choices.botanical .name,#walk .chapters .name,header .botanical .name{width:calc(100% - 4px);padding:0 1px;min-height:32px}
+ header .botanical .name{font-size:clamp(10px,3vw,13px)}
+ #choices.botanical button,#walk .chapters button{padding-top:1px}
+ #choices.botanical svg,header .botanical svg,#walk .chapters svg{height:16px}
+ .controls{gap:3px}
+ .controls button{background:radial-gradient(circle,#46375a 57%,transparent 60%);border:none}
+ .controls .wedding{display:none}
+ #watch{padding:0 12px;font-size:13px}
+ .intro .actions{gap:8px}
+}
+@media(max-width:370px){
+ #walk .chapters .name{font-size:10.5px}
+ .intro .actions{flex-direction:column}
+ .intro .actions>*{width:205px}
+ .controls{gap:1px}
+}
+@media(max-height:500px){header .botanical .name{min-height:28px}header .botanical svg{height:15px}}
+@media(forced-colors:active){.botanical [aria-pressed=true] .name,.botanical [aria-current] .name{outline:2px solid Highlight}}
+</style>
+</html>
