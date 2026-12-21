@@ -1,5 +1,8 @@
 <!doctype html>
-<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gather — Event planning</title>
+<html lang="en"><meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow,noimageindex,nosnippet">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-aub2GKHPR8vwpCMdGueoESGscNgaSAsF8Q6/fEXHZ/U=' 'sha256-YCremmLqOE2SRawiYp/q+VAh7jgbgl/OnNhoMcU7qfY=' 'sha256-42RIcTk4deQ6ExEc6w5G4Gu/P05CxLJLzAI11ItnQYE=' 'sha256-dCvTJRawZZyZnl+RhA3BbL/A/uMpNzi24T4Nzzru08Y=' 'sha256-8nIaN2rRmSWPIEMfT1uvzmXgF+kOcrGVVORhYI0mne4=' 'sha256-s32A9T/lzDV4xRjsh5sN+VdLxgtJJem3T5pp3rpbcBg='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Gather — Event planning</title>
 <style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:#0c0a11;color:#faf8ff;font:15px Arial,sans-serif}body{margin:0;overflow-x:hidden}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{border:none;background:none}a,button{transition:.25s}a:hover,button:hover{color:#dbbdff;transform:translateY(-2px)}
 header,nav,.controls,footer,.brand,.cta,.actions{display:flex;align-items:center}header,footer{width:min(90%,1180px);margin:auto;justify-content:space-between;height:84px}nav{gap:32px;font-size:14px;color:#d4cedd}.brand{font-size:25px;letter-spacing:-1.1px;font-weight:600;gap:9px}.brand svg{width:32px;fill:#cfb3ff}.cta{background:#f7f4ff;color:#181322;padding:13px 21px;border-radius:30px;gap:14px;font-weight:500;justify-content:center}.cta:hover{background:#dfccff;color:#120c1d;box-shadow:0 0 28px #bc92ff42}nav .cta{padding:10px 17px}
@@ -94,14 +97,14 @@ header nav{gap:20px}header .botanical{width:min(51vw,550px)}header .botanical>a{
 <section id="previews" aria-label="Product previews">
 <div class="kicker">✦ &nbsp; Inside Gather</div><h2>Start with <em>the room.</em></h2><p>See how the tables fit around the aisle. Then explore seating, meals and guest arrivals.</p>
 <div id="choices" class="botanical" role="group" aria-label="Product previews"></div>
-<button id="shot" aria-label="Enlarge preview"><img alt="" loading="lazy" draggable="false"></button>
+<button id="shot" aria-label="Enlarge preview"><img draggable="false" decoding="async" alt="" loading="lazy"></button>
 <div class="switch"><button aria-label="Previous preview" data-step="-1">←</button><div id="caption" aria-live="polite"></div><button aria-label="Next preview" data-step="1">→</button></div>
 <button id="zoom">View full size ↗</button>
-<dialog id="viewer" aria-label="Expanded product preview"><img id="large" alt="" draggable="false"><div class="switch"><strong aria-live="polite"></strong><button aria-label="Previous preview" data-step="-1">←</button><button aria-label="Next preview" data-step="1">→</button><button id="dismiss" aria-label="Close preview">×</button></div></dialog>
+<dialog id="viewer" aria-label="Expanded product preview"><img draggable="false" decoding="async" id="large" alt="" draggable="false"><div class="switch"><strong aria-live="polite"></strong><button aria-label="Previous preview" data-step="-1">←</button><button aria-label="Next preview" data-step="1">→</button><button id="dismiss" aria-label="Close preview">×</button></div></dialog>
 </section>
-<div id="walk"><div class="tourIntro"><div class="kicker">✦ &nbsp; Wedding walkthrough</div><h2>From floor plan to <em>first guest.</em></h2><p>Follow Leila and Sam’s wedding in five minutes, or jump straight to the step you need.</p></div><div class="chapters botanical" role="group" aria-label="Video chapters"><button class="active" aria-pressed="true" data-t="1"><span class="name">Overview</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="50"><span class="name">Floor plan</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="175"><span class="name">Invitations</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="222"><span class="name">Seating</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="250"><span class="name">Check-in</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button></div><figure id="demo"><div class="controls"><i class="dot"></i>Leila &amp; Sam’s Wedding <span class="label" style="color:#b3a9c3"> / &nbsp; Product walkthrough</span><time></time><button id="play" aria-label="Pause">Ⅱ</button><button id="expand" aria-label="Fullscreen">⛶</button></div>
-<input type="range" aria-label="Video position" min="1" max="302" step=".1" value="1">
-<div class="screen"><video muted playsinline preload="auto" src="demo.mp4#t=1"></video><video id="front" muted playsinline preload="auto" src="demo.mp4#t=1"></video></div></figure>
+<div id="walk"><div class="tourIntro"><div class="kicker">✦ &nbsp; Wedding highlights</div><h2>From floor plan to <em>finished room.</em></h2><p>See the layout, invitation and finished room in 25 seconds. Tap a scene to jump ahead.</p></div><div class="chapters botanical" role="group" aria-label="Video chapters"><button class="active" aria-pressed="true" data-t="0"><span class="name">Overview</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="3"><span class="name">Floor plan</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="9"><span class="name">Invitations</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="15"><span class="name">3D tour</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button><button data-t="22"><span class="name">Final view</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg></button></div><figure id="demo"><div class="controls"><i class="dot"></i><span>Leila &amp; Sam<span class="wedding">’s Wedding</span></span> <span class="label" style="color:#b3a9c3"> / &nbsp; Wedding highlights</span><time>0:00 / 0:25</time><button id="play" aria-label="Pause">Ⅱ</button><button id="expand" aria-label="Fullscreen">⛶</button></div>
+<input type="range" aria-label="Video position" min="0" max="25" step=".1" value="0">
+<div class="screen"><video controlslist="nodownload noremoteplayback" disablepictureinpicture muted playsinline preload="none"></video><video id="front" controlslist="nodownload noremoteplayback" disablepictureinpicture muted playsinline preload="none"></video><button id="cover">▶ Play tour</button></div></figure>
 </div>
 <style>
 #previews{padding-top:24px}
@@ -217,12 +220,14 @@ footer a{font-size:14px}
 <footer>Gather <a href="#contact">Contact us</a> <a href="#">Back to top ↑</a></footer>
 <script>
 const $=s=>document.querySelector(s), reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const connection=navigator.connection||{},compact=matchMedia('(max-width:760px), (pointer:coarse)').matches;
+const lite=!!(connection.saveData||/2g|3g/.test(connection.effectiveType||'')||connection.downlink<1.5||navigator.hardwareConcurrency<=2||navigator.deviceMemory<=2);
 const c=$('#sky'),g=c.getContext('2d');
 let w,h,px=0,py=0,x=0,y=0,last=-100,frame;
-const sparks=Array.from({length:320},()=>[Math.random(),Math.random(),Math.random(),Math.random()*6.28]);
+const sparks=Array.from({length:lite?42:compact?105:320},()=>[Math.random(),Math.random(),Math.random(),Math.random()*6.28]);
 function size(){
  w=c.clientWidth;h=c.clientHeight;
- const ratio=Math.min(devicePixelRatio||1,1.6);
+ const ratio=Math.min(devicePixelRatio||1,lite?1:compact?1.2:1.6);
  c.width=w*ratio;c.height=h*ratio;g.setTransform(ratio,0,0,ratio,0,0);
 }
 function glow(cx,cy,r,color){
@@ -256,7 +261,7 @@ function paint(ms){
    g.rotate(tau/8);
    let lit=Math.pow((1+Math.cos(t*.88-j*tau/8+phase))/2,5);
    g.strokeStyle='rgba(255,216,178,'+(.28+.7*lit)+')';
-   g.beginPath();g.roundRect(-r*.18,-r*1.37,r*.36,r*.28,5);g.stroke();
+   g.beginPath();(g.roundRect||g.rect).call(g,-r*.18,-r*1.37,r*.36,r*.28,5);g.stroke();
    oval(0,-r*.71,r*.133,r*.133,0);
    if(lit>.25)glow(0,-r*1.23,r*.39,'rgba(255,199,125,'+lit*.58+')')
   }
@@ -274,8 +279,8 @@ function paint(ms){
    g.strokeStyle='#ffcda866';g.setLineDash([2,7]);g.lineDashOffset=-t*8;
    g.beginPath();g.moveTo(space*.7,side?276:292);g.quadraticCurveTo(space*.45,300,space*.5,side?313:302);g.stroke();g.setLineDash([])
   }
-  g.globalAlpha=.86;
-  const reach=small?42:space*.39;
+  g.globalAlpha=small?(side?.54:.6):.86;
+  const reach=small?32:space*.39;
   for(let j=0;j<2;j++){
    g.save();g.translate(j?space*1.24:0,j?628:92);
    if(j)g.rotate(2.12);
@@ -311,32 +316,65 @@ function paint(ms){
   g.restore()
  }
 }
-function tick(ms){if(ms-last>=32){paint(ms);last=ms}frame=requestAnimationFrame(tick)}
-function restart(){cancelAnimationFrame(frame);size();paint(0);if(!reduced&&!document.hidden&&scrollY<h)frame=requestAnimationFrame(tick)}
+function tick(ms){if(ms-last>=(lite?95:compact?45:32)){paint(ms);last=ms}frame=requestAnimationFrame(tick)}
+function restart(){cancelAnimationFrame(frame);if(!g||document.hidden||scrollY>=830)return;size();paint(performance.now());if(!reduced&&!document.hidden&&scrollY<h)frame=requestAnimationFrame(tick)}
 window.addEventListener('pointermove',e=>{px=e.clientX/innerWidth*2-1;py=e.clientY/innerHeight*2-1},{passive:true});
-window.addEventListener('resize',restart);
+window.addEventListener('resize',()=>{if(c.clientWidth!==w)restart()});
 document.addEventListener('visibilitychange',restart);
-let onTop=scrollY<830;
+h=830;let onTop=scrollY<830;
 window.addEventListener('scroll',()=>{if(onTop!==(scrollY<h)){onTop=!onTop;restart()}},{passive:true});
 restart();
 let [back,v]=document.querySelectorAll('video'),slider=$('input'),play=$('#play'),chap=[...document.querySelectorAll('[data-t]')],mix=false;
-function state(){play.textContent=v.paused?'▷':'Ⅱ';play.ariaLabel=v.paused?'Play':'Pause'}
-function run(){v.play().catch(state)}
-function jump(t){if(mix)return;v.currentTime=t;run()}
+document.querySelectorAll('.screen,#shot,#large').forEach(media=>media.addEventListener('contextmenu',e=>e.preventDefault()));
+const screenBox=$('.screen'),cover=$('#cover'),movie='tour.mp4';
+let visible=false,manualPause=false,started=false,waiting=false;
+function state(){
+ play.textContent=v.paused?'▶':'Ⅱ';
+ play.setAttribute('aria-label',v.paused?'Play':'Pause');
+ cover.hidden=!v.paused&&!waiting;
+ cover.textContent=waiting?'Loading…':v.error?'Retry video':'▶  Play tour';
+}
+function source(el){if(!el.hasAttribute('src')||el.error)el.src=movie}
+function run(){
+ started=true;source(v);
+ v.play().catch(()=>{waiting=false;state()})
+}
+function jump(t){if(mix)return;manualPause=false;source(v);v.currentTime=t;run()}
 function show(){ $('#demo').scrollIntoView({block:'start'}) }
-$('#watch').onclick=()=>{jump(1);show()};
+$('#watch').onclick=()=>{jump(0);show()};
 chap.forEach(b=>b.onclick=()=>{jump(+b.dataset.t);show()});
-slider.oninput=()=>{if(!mix)v.currentTime=+slider.value};
-play.onclick=()=>{if(v.paused)run();else v.pause();if(mix)v.paused?back.pause():back.play()};
-$('#expand').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if($('#demo').requestFullscreen)$('#demo').requestFullscreen();else v.webkitEnterFullscreen?.()};
+slider.oninput=()=>{if(!mix){source(v);v.currentTime=+slider.value}};
+function pauseBoth(){v.pause();back.pause();waiting=false;state()}
+play.onclick=cover.onclick=()=>{if(v.paused||v.error){manualPause=false;run();if(mix)back.play().catch(()=>{})}else{manualPause=true;pauseBoth()}};
+$('#expand').onclick=async()=>{
+ try{
+ if(document.fullscreenElement)await document.exitFullscreen();
+ else if($('#demo').requestFullscreen)await $('#demo').requestFullscreen();
+ else if(v.webkitEnterFullscreen){run();v.webkitEnterFullscreen()}
+ else $('#demo').classList.toggle('wide')
+ }catch{ $('#demo').classList.toggle('wide') }
+};
 for(let el of [v,back]){
-el.onpause=el.onplay=state;
-el.ontimeupdate=()=>{if(el!==v)return;
-let t=v.currentTime;slider.value=t;$('time').textContent=Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')+' / 5:03';
-chap.forEach((b,i)=>{const active=(i===0||t>=+b.dataset.t)&&t<+(chap[i+1]?.dataset.t||304);b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});
-if(t>=301.6&&!mix&&!v.paused){mix=true;back.play().then(()=>{$('#front').style.opacity=v.id?'0':'1';setTimeout(()=>{[v,back]=[back,v];back.pause();back.currentTime=1;mix=false;state()},700)}).catch(()=>{mix=false;jump(1)})}};
-el.onended=()=>{if(el===v&&!mix)jump(1)}}
-if(!reduced)run();else state();
+ el.onpause=el.onplaying=el.onerror=()=>{if(el===v){waiting=false;state()}};
+ el.onwaiting=()=>{if(el===v&&!el.paused){waiting=true;state()}};
+ el.ontimeupdate=()=>{if(el!==v)return;
+ let t=v.currentTime;slider.value=t;$('time').textContent=Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')+' / 0:25';
+ chap.forEach((b,i)=>{const active=(i===0||t>=+b.dataset.t)&&t<+(chap[i+1]?.dataset.t||26);if(b.classList.contains('active')!==active){b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))}});
+ if(t>20&&!lite&&!reduced&&!back.hasAttribute('src')){back.preload='auto';source(back)}
+ if(t>=24.1&&!lite&&!reduced&&!mix&&!v.paused&&back.readyState>=3){
+ mix=true;back.play().then(()=>{$('#front').style.opacity=v.id?'0':'1';setTimeout(()=>{[v,back]=[back,v];back.pause();back.currentTime=0;mix=false;state()},700)}).catch(()=>{mix=false;if(v.ended&&!manualPause)jump(0)})}
+ };
+ el.onended=()=>{if(el===v&&!mix&&!manualPause)jump(0)}
+}
+function syncVideo(){
+ if(document.hidden||(!visible&&!document.fullscreenElement&&!v.webkitDisplayingFullscreen)){pauseBoth();return}
+ if(!manualPause&&(started||(!lite&&!reduced))&&v.paused)run()
+}
+state();
+if('IntersectionObserver' in window){
+ new IntersectionObserver(([entry])=>{visible=entry.isIntersecting&&entry.intersectionRatio>=.18;syncVideo()},{threshold:[0,.18]}).observe(screenBox);
+ document.addEventListener('visibilitychange',syncVideo)
+}
 </script>
 <style>figure:fullscreen{display:flex;flex-direction:column;justify-content:center;background:#0c0a11}.screen{max-height:calc(100vh - 85px);margin:auto;width:100%}figure:fullscreen .screen{margin:0}</style>
 <style>
@@ -360,7 +398,7 @@ function mount(){(document.fullscreenElement||document.body).append(layer)}
 mount();document.addEventListener('fullscreenchange',mount);
 let lastTime=-100,prevX=-100,prevY=-100;
 function add(type,x,y,color,size,frames,duration){
- if(layer.childElementCount>=85)layer.firstChild.remove();
+ if(!layer.animate)return;if(layer.childElementCount>=(compact?26:85))layer.firstChild.remove();
  const el=document.createElement('i');el.className=type;
  Object.assign(el.style,{left:x-size/2+'px',top:y-size/2+'px',width:size+'px',height:size+'px',color});
  layer.append(el);
@@ -384,9 +422,9 @@ document.addEventListener('pointermove',e=>{
 document.addEventListener('pointerdown',e=>{
  if(e.button!==0)return;
  const colors=palette(e.target),x=e.clientX,y=e.clientY;
- if(motion.matches){add('ring',x,y,colors[0],32,[{opacity:.85},{opacity:0}],160);return}
+ if(motion.matches||lite){add('ring',x,y,colors[0],32,[{opacity:.85},{opacity:0}],160);return}
  for(let i=0;i<2;i++)add('ring',x,y,colors[i],80,[{transform:'scale(.08)',opacity:1},{transform:'scale('+(i?.83:1.45)+')',opacity:0}],i?510:720);
- for(let i=0;i<14;i++)sparkle(x,y,colors,i*Math.PI/7,32+Math.random()*48,true)
+ const amount=compact?6:14;for(let i=0;i<amount;i++)sparkle(x,y,colors,i*2*Math.PI/amount,32+Math.random()*48,true)
 },{passive:true,capture:true})
 })();
 </script>
@@ -397,26 +435,26 @@ const slides=[
  ['plan','Floor plan','Arrange tables and mark the aisle, entrance and ceremony space.'],
  ['tables','Table map','Select a table to see who’s seated there and what they ordered.'],
  ['meals','Meals','Compare meal totals with arrivals and check dietary notes.'],
- ['arrival','Check-in','Scan a guest pass to check in the whole party and find their table.'],
+ ['checkin','Check-in','Scan a guest pass to check in the whole party and find their table.'],
  ['team','Workspaces','Invite planners to your workspace and give crew access to individual events.']
 ];
 const root=document.querySelector('#previews'),find=s=>root.querySelector(s),viewer=find('dialog'),shot=find('#shot img'),large=find('#large');
 let index=0;
 const buttons=slides.map((s,i)=>{
- const button=document.createElement('button');button.innerHTML='<span class="name">'+s[1]+'</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg>';button.onclick=()=>select(i);find('#choices').append(button);return button
+ const button=document.createElement('button');button.innerHTML='<span class="name">'+s[1]+'</span><svg aria-hidden="true" viewBox="0 0 120 24" preserveAspectRatio="none"><path class="stem" d="M0 12 C20 1 38 23 60 12 S100 23 120 12"/><g class="leaves"><path d="M56 14Q47 2 39 5Q42 14 56 14M64 10Q75 21 81 18Q78 9 64 10"/></g><path class="bud" d="M60 5Q61 11 66 12Q61 13 60 19Q59 13 54 12Q59 11 60 5"/></svg>';button.onclick=()=>{select(i);find('#choices').scrollIntoView({block:'start'})};find('#choices').append(button);return button
 });
 function select(i){
  index=(i+slides.length)%slides.length;
  const [file,label,caption]=slides[index];
  buttons.forEach((btn,j)=>btn.setAttribute('aria-pressed',String(index===j)));
- shot.src=file+'.png';shot.alt=label+' — '+caption;
+ shot.src=(lite||innerWidth<761)&&['room','plan'].includes(file)?file+'-small.jpg':file+(file==='checkin'?'.svg':'.png');shot.alt=label+' — '+caption;
  find('#caption').innerHTML='<span>0'+(index+1)+' / 06</span>'+caption;
  find('strong').textContent=label;
- if(viewer.open){large.src=shot.src;large.alt=shot.alt}
- if(!matchMedia('(prefers-reduced-motion: reduce)').matches)(viewer.open?large:shot).animate([{opacity:.35,transform:'scale(.99)'},{opacity:1,transform:'scale(1)'}],{duration:340,easing:'ease-out'})
+ if(viewer.open){large.src=file+(file==='checkin'?'.svg':'.png');large.alt=shot.alt}
+ if(shot.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)(viewer.open?large:shot).animate([{opacity:.35,transform:'scale(.99)'},{opacity:1,transform:'scale(1)'}],{duration:340,easing:'ease-out'})
 }
 root.querySelectorAll('[data-step]').forEach(btn=>btn.onclick=()=>select(index+Number(btn.dataset.step)));
-find('#shot').onclick=find('#zoom').onclick=()=>{viewer.showModal();select(index)};
+find('#shot').onclick=find('#zoom').onclick=()=>{if(!viewer.showModal){window.open(shot.src,'_blank');return}viewer.showModal();select(index)};
 find('#dismiss').onclick=()=>viewer.close();
 viewer.onclick=e=>{if(e.target===viewer)viewer.close()};
 root.addEventListener('keydown',e=>{
@@ -439,13 +477,13 @@ select(0)
 (()=>{
 const links=[...document.querySelectorAll('header .botanical a')];
 const targets=links.map(a=>document.querySelector(a.hash));
-function position(){
+let previous=-1;function position(){
  let current=0;
  targets.forEach((el,i)=>{if(el.getBoundingClientRect().top<=document.querySelector('header').offsetHeight+90)current=i});
  if(window.scrollY+innerHeight>=document.documentElement.scrollHeight-3)current=links.length-1;
- links.forEach((a,i)=>{if(i===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
+ if(previous===current)return;previous=current;links.forEach((a,i)=>{if(i===current)a.setAttribute('aria-current','location');else a.removeAttribute('aria-current')})
 }
-addEventListener('scroll',position,{passive:true});addEventListener('resize',position);addEventListener('load',position);position();
+let queued=false;addEventListener('scroll',()=>{if(!queued){queued=true;requestAnimationFrame(()=>{queued=false;position()})}},{passive:true});addEventListener('resize',position);addEventListener('load',position);position();
 document.querySelectorAll('.botanical a,.botanical button').forEach(el=>{
  el.addEventListener('pointerdown',()=>{el.classList.add('bloom');setTimeout(()=>el.classList.remove('bloom'),1500)})
 })
@@ -467,7 +505,7 @@ document.querySelectorAll('.botanical a,.botanical button').forEach(el=>{
 </style>
 <script>
 (()=>{
-if(matchMedia('(prefers-reduced-motion: reduce)').matches||!window.IntersectionObserver||!Element.prototype.animate)return;
+if(lite||matchMedia('(prefers-reduced-motion: reduce)').matches||!window.IntersectionObserver||!Element.prototype.animate)return;
 const dirs=[[.32,.42,-5],[-.42,.12,4],[.12,-.32,-3],[-.1,.5,3],[.4,-.14,5],[-.28,.28,-3]];
 const observed=new IntersectionObserver(entries=>{
  for(const entry of entries){
@@ -475,18 +513,18 @@ const observed=new IntersectionObserver(entries=>{
   const el=entry.target;
   observed.unobserve(el);el.style.opacity='';
   const small=el.matches('p,.kicker,.name'),heading=el.matches('h1,h2');
-  const delay=el.matches('h1')?260:el.matches('.intro p')?940:el.matches('.name')?Number(el.dataset.slot)*115:0;
+  const delay=el.matches('h1')?(compact?60:260):el.matches('.intro p')?940:el.matches('.name')?Number(el.dataset.slot)*115:0;
   el.querySelectorAll('.dew').forEach((word,i)=>{
    const j=i+Number(el.dataset.phase),[x,y,a]=dirs[j%dirs.length];
-   const start=delay+i*(heading?195:el.matches('p')?58:90);
-   const duration=heading?1830:1270;
+   const start=delay+i*(heading?(compact?145:195):el.matches('p')?58:90);
+   const duration=heading?(compact?1400:1830):1270;
    word.animate([
     {opacity:0,transform:'translate('+x+'em,'+y+'em) scale(.84) rotate('+a+'deg)',filter:'blur(6px)'},
     {opacity:1,transform:'translateY(-.035em) scale(1.025)',filter:'blur(0)',offset:.69},
     {opacity:1,transform:'none',filter:'none'}
    ],{duration,delay:start,fill:'backwards',easing:'cubic-bezier(.22,.65,.23,1)'});
    if(small&&i%3!==0)return;
-   for(let k=0;k<(heading?7:2);k++){
+   for(let k=0;k<(heading?(compact?3:7):compact?1:2);k++){
     const star=document.createElement('i'),n=j*13+k*7;
     star.className='dust';star.setAttribute('aria-hidden','true');
     star.textContent=k%3?'✦':'•';
@@ -511,8 +549,67 @@ document.querySelectorAll('.intro h1,.intro p,.kicker,h2,#choices .name').forEac
    }))
   }
  }
- split(el);el.style.opacity='0';observed.observe(el)
+ if(compact&&el.matches('p,.name'))return;split(el);el.style.opacity='0';observed.observe(el)
 })
 })();
 </script>
-</html>
+<style>
+.screen{background:#271e28 url(room-small.jpg) center/contain no-repeat}
+#cover{position:absolute;inset:0;margin:auto;width:148px;height:48px;border-radius:30px;background:#1b112cef;color:#fff;box-shadow:0 0 25px #25153250}
+#cover[hidden]{display:none}
+video:not([src]){visibility:hidden}
+#demo.wide{position:fixed;inset:0;margin:auto;z-index:40;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center}
+#demo.wide .screen{margin:0}
+.controls button,#zoom,#watch,header nav>a,header .brand,footer>a{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+.controls button{min-width:44px;font-size:19px}
+#demo input{height:24px;margin:0 0 4px;display:block}
+#watch{padding:0 5px}
+@media(max-width:760px){
+ header .botanical a{font-size:clamp(11px,3.2vw,14px);min-height:48px}
+ header .brand{margin:0}
+ body>header{padding-top:4px}
+ #choices.botanical button{min-height:45px}
+ #walk .chapters button{font-size:clamp(11px,3.1vw,13px)}
+ #choices.botanical,body>header,#walk .chapters{backdrop-filter:none;background:#120e1bfa}
+ .controls{gap:1px}
+ .controls .dot{display:none}
+ .controls time{font-size:11px;white-space:nowrap}
+ .controls button{padding:0}
+ .intro{padding-top:40px}
+ .intro p,#previews>p{padding:0 8px}
+ #demo input{height:32px}
+ .dew{filter:none!important}
+ .botanical :is(a,button):hover:not(:focus-visible,.bloom) .stem,.botanical :is(a,button):hover:not(:focus-visible,.bloom) .leaves{animation:none}
+}
+@media(max-width:370px){
+ .controls .wedding{display:none}.controls{font-size:12px}
+ .controls time{font-size:10px}
+ .intro .actions{gap:5px}
+ .intro .actions .cta{padding:13px 12px;gap:6px}
+ .people address{font-size:14px}
+ .people address span{width:52px}
+ .billing{max-width:100%}
+}
+@media(max-height:500px){body>header nav>a,body>header nav>a.cta,header .brand{display:none}header .botanical a{min-height:44px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*{animation:none!important;transition:none!important}}
+</style>
+
+<style>
+:root{--view:100vh;--tabs:76px;--gallery:80px}
+@supports(height:100svh){:root{--view:100svh}}
+@media(max-width:760px){:root{--gallery:108px}}
+@media(max-height:500px){:root{--tabs:0px;--gallery:0px}#demo{scroll-margin-top:0}}
+#shot{min-width:0;grid-template-columns:minmax(0,1fr);max-width:100%;margin:auto}
+#shot img{max-height:max(110px,calc(var(--view) - var(--bar) - var(--gallery) - 64px));object-fit:contain;min-width:0}
+#demo .screen{max-height:max(110px,calc(var(--view) - var(--bar) - var(--tabs) - 124px));width:100%}
+#demo video,#large{object-fit:contain}
+#demo:fullscreen .screen,#demo.wide .screen{max-height:calc(var(--view) - 105px);height:100%}
+#large{max-height:calc(var(--view) - 105px)}
+#shot,#large,.screen{user-select:none;-webkit-touch-callout:none}
+#demo .screen:after,#shot:after{content:'Gather';position:absolute;bottom:9%;right:2%;font:italic 15px Georgia,serif;background:#241735a6;color:white;padding:3px 9px;border-radius:20px;pointer-events:none}
+#shot{position:relative}
+#shot:after{bottom:5%;font-size:12px}
+@media(max-height:500px){#choices.botanical{grid-template-columns:repeat(6,minmax(0,1fr));padding:0}#choices.botanical button{font-size:12px}#shot img{max-height:calc(var(--view) - 148px)}}
+@supports not (aspect-ratio:1){#demo .screen{height:60vw}#shot img{height:52vw}}
+</style>
+<style>#demo video[src]{background:#17121d}#shot img{display:block}#demo .screen{background-size:contain}</style></html>
