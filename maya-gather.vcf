@@ -1,0 +1,8 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Ellis;Maya;;;
+FN:Maya Ellis
+ORG:Gather
+TEL;TYPE=CELL:+12025550142
+EMAIL;TYPE=INTERNET:maya@example.com
+END:VCARD
