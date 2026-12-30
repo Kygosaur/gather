@@ -2,7 +2,7 @@
 <html lang="en"><meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noimageindex,nosnippet">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'sha256-ElE0YCrt0Gi5Kqdpmdk5Hht3fLXuywpSy5g3xGq6T5g=' 'sha256-/iRPlQJezvNoaDDfuvNrgOPsuCybuxQOOKcy9nFA0sY=' 'sha256-rrQnNUHxBQgo/EJ7vdUAGBhJUhuXuhGCXArd2zAD81A=' 'sha256-kyW8KAby64uatXkv8F6M08oL7ME7SC1WjrqxBkJXgGk=' 'sha256-Eb3uEFqbgOgK4xBHTbUmdWQjBwi8bIBKN/8li//BrrY=' 'sha256-8nIaN2rRmSWPIEMfT1uvzmXgF+kOcrGVVORhYI0mne4=' 'sha256-HU8qEcRbyTxPXPgxBrfvkpp4oP0TQq8fy/cU+RvwPJk=' 'sha256-mzx53dvvBaMWgVJbq2Q4CuSwcs3tNPKUl7PzRPdj6T0=' 'sha256-qxNHHFoKkHsQx1VJW1Cl1187ccBNwKYEVuNY93euEQg=' 'sha256-gAAicOQlLtec3Ow2aMz0fzQbbLqy+3nGkrxvt8xaRts='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-normal.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-italic.woff2"><title>Gather — Wedding planning</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'sha256-ElE0YCrt0Gi5Kqdpmdk5Hht3fLXuywpSy5g3xGq6T5g=' 'sha256-/iRPlQJezvNoaDDfuvNrgOPsuCybuxQOOKcy9nFA0sY=' 'sha256-rrQnNUHxBQgo/EJ7vdUAGBhJUhuXuhGCXArd2zAD81A=' 'sha256-C4D0VM+y3Oa6q1tJ4GB2xoi4SADoX4tg7hJ875SOeZw=' 'sha256-Eb3uEFqbgOgK4xBHTbUmdWQjBwi8bIBKN/8li//BrrY=' 'sha256-8nIaN2rRmSWPIEMfT1uvzmXgF+kOcrGVVORhYI0mne4=' 'sha256-HU8qEcRbyTxPXPgxBrfvkpp4oP0TQq8fy/cU+RvwPJk=' 'sha256-mzx53dvvBaMWgVJbq2Q4CuSwcs3tNPKUl7PzRPdj6T0=' 'sha256-qxNHHFoKkHsQx1VJW1Cl1187ccBNwKYEVuNY93euEQg=' 'sha256-QtrWQUuO6UTO6N9QhQQkEQRaFOBtjltm0HdQvR+wfys='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-normal.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-italic.woff2"><title>Gather — Wedding planning</title>
 <script>
 function ivory(){return document.documentElement.classList.contains('ivory')}
 try{document.documentElement.classList.toggle('ivory',localStorage.getItem('gather-theme')==='ivory')}catch{}
@@ -429,7 +429,7 @@ document.addEventListener('pointermove',e=>{
  sparkle(prevX+6,prevY+10,palette(e.target),Math.random()*6.28,8+Math.random()*19,false)
 },{passive:true});
 document.addEventListener('pointerdown',e=>{
- if(e.button!==0||!e.target.closest('a,button,input'))return;
+ if(e.button!==0||e.target.closest('#theme')||!e.target.closest('a,button,input'))return;
  const colors=palette(e.target),x=e.clientX,y=e.clientY;
  if(motion.matches||lite){add('ring',x,y,colors[0],32,[{opacity:.85},{opacity:0}],160);return}
  for(let i=0;i<2;i++)add('ring',x,y,colors[i],80,[{transform:'scale(.08)',opacity:1},{transform:'scale('+(i?.83:1.45)+')',opacity:0}],i?510:720);
@@ -953,8 +953,87 @@ header nav{gap:clamp(6px,1.35vw,22px)}
 .ivory header .botanical a:hover .name,.ivory #walk .chapters button:hover .name,.ivory #choices button:hover .name{background:#612640!important;color:white!important}
 .ivory .controls button:hover,.ivory #cover:hover,.ivory #viewer button:hover{color:#fff}
 @media(min-width:941px) and (max-width:1080px){header .botanical .name{font-size:12px}}
+
+.wave-jewel{position:fixed;z-index:10001;pointer-events:none;background:currentColor;clip-path:polygon(50% 0,59% 38%,95% 50%,59% 60%,50% 100%,41% 60%,5% 50%,41% 38%)}
+.wedding-wave::view-transition{pointer-events:none}
+.wedding-wave::view-transition-group(root){animation:none}
+.wedding-wave::view-transition-old(root),.wedding-wave::view-transition-new(root){animation:none;mix-blend-mode:normal}
+.wedding-wave::view-transition-new(root){animation:bridalReveal var(--wave-time) cubic-bezier(.333333,.666667,.666667,1) both}
+@keyframes bridalReveal{from{clip-path:circle(0px at var(--origin))}to{clip-path:circle(var(--reach) at var(--origin))}}
+@keyframes bridalSpark{0%{opacity:0;transform:scale(.1) rotate(-35deg)}27%{opacity:1;transform:scale(1.12)}100%{opacity:0;transform:var(--drift) rotate(55deg) scale(.16)}}
+.wedding-wave::view-transition-group(twinkle0){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle0){--drift:var(--drift0);animation:bridalSpark 235ms var(--delay0) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle1){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle1){--drift:var(--drift1);animation:bridalSpark 235ms var(--delay1) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle2){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle2){--drift:var(--drift2);animation:bridalSpark 235ms var(--delay2) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle3){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle3){--drift:var(--drift3);animation:bridalSpark 235ms var(--delay3) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle4){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle4){--drift:var(--drift4);animation:bridalSpark 235ms var(--delay4) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle5){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle5){--drift:var(--drift5);animation:bridalSpark 235ms var(--delay5) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle6){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle6){--drift:var(--drift6);animation:bridalSpark 235ms var(--delay6) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle7){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle7){--drift:var(--drift7);animation:bridalSpark 235ms var(--delay7) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle8){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle8){--drift:var(--drift8);animation:bridalSpark 235ms var(--delay8) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle9){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle9){--drift:var(--drift9);animation:bridalSpark 235ms var(--delay9) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle10){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle10){--drift:var(--drift10);animation:bridalSpark 235ms var(--delay10) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle11){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle11){--drift:var(--drift11);animation:bridalSpark 235ms var(--delay11) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle12){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle12){--drift:var(--drift12);animation:bridalSpark 235ms var(--delay12) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle13){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle13){--drift:var(--drift13);animation:bridalSpark 235ms var(--delay13) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle14){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle14){--drift:var(--drift14);animation:bridalSpark 235ms var(--delay14) ease-out both;mix-blend-mode:normal}
+.wedding-wave::view-transition-group(twinkle15){z-index:2;animation:none}.wedding-wave::view-transition-new(twinkle15){--drift:var(--drift15);animation:bridalSpark 235ms var(--delay15) ease-out both;mix-blend-mode:normal}
 </style><script>
 (()=>{const b=document.getElementById('theme')
 function label(){b.title='Switch to '+(ivory()?'dark':'light')+' mode';b.setAttribute('aria-label',b.title)}
-label();b.onclick=()=>{document.documentElement.classList.toggle('ivory');label();try{localStorage.setItem('gather-theme',ivory()?'ivory':'midnight')}catch{}window.dispatchEvent(new Event('resize'))}})()
+label();function change(){document.documentElement.classList.toggle('ivory');label();try{localStorage.setItem('gather-theme',ivory()?'ivory':'midnight')}catch{}window.dispatchEvent(new Event('resize'))}
+const root=document.documentElement
+let busy=false
+b.onclick=()=>{
+ if(busy)return
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+ const compact=innerWidth<760||matchMedia('(pointer:coarse)').matches
+ if(reduced||!document.startViewTransition||navigator.connection?.saveData||navigator.hardwareConcurrency<=2||navigator.deviceMemory<=2){
+  change()
+  if(!reduced)b.animate?.([{transform:'scale(.84)'},{transform:'scale(1)'}],{duration:260,easing:'ease-out'})
+  return
+ }
+ const box=b.getBoundingClientRect(),x=box.left+box.width/2,y=box.top+box.height/2
+ const w=innerWidth,h=innerHeight,r=Math.ceil(Math.hypot(Math.max(x,w-x),Math.max(y,h-y)))+2
+ const duration=compact?640:880,count=compact?7:16
+ const stars=[]
+ busy=true
+ root.classList.add('wedding-wave')
+ root.style.setProperty('--origin',x+'px '+y+'px')
+ root.style.setProperty('--reach',r+'px')
+ root.style.setProperty('--wave-time',duration+'ms')
+ let changed=false
+ function apply(){
+  if(changed)return
+  changed=true
+  change()
+  for(let i=0;i<count;i++){
+   const star=document.createElement('span'),name='twinkle'+i
+   const u=(i*.618+.24)%1,v=(i+.55)/count
+   const dx=(.05+.9*u)*w-x,dy=(.05+.9*v)*h-y
+   const distance=Math.hypot(dx,dy),angle=Math.atan2(dy,dx)
+   const size=compact?13+i%3*2:14+i%4*3
+   const color=(ivory()?['#963454','#ac5811','#702a65']:['#fff0b9','#ffcfef','#fffaf4'])[i%3]
+   star.className='wave-jewel'
+   star.setAttribute('aria-hidden','true')
+   star.style.cssText='view-transition-name:'+name+';left:'+(x+dx-size/2)+'px;top:'+(y+dy-size/2)+'px;width:'+size+'px;height:'+size+'px;color:'+color
+   document.body.append(star)
+   stars.push(star)
+   // Match the expanding edge's quadratic ease-out.
+   const start=duration*(1-Math.sqrt(1-distance/r))
+   root.style.setProperty('--delay'+i,Math.max(0,start-45)+'ms')
+   root.style.setProperty('--drift'+i,'translate('+Math.cos(angle)*19+'px,'+Math.sin(angle)*19+'px)')
+  }
+ }
+ function cleanup(){
+  for(const star of stars)star.remove()
+  root.classList.remove('wedding-wave')
+  for(const key of ['origin','reach','wave-time',...stars.flatMap((_,i)=>['delay'+i,'drift'+i])])root.style.removeProperty('--'+key)
+  busy=false
+ }
+ try{
+  const t=document.startViewTransition(apply)
+  t.finished.then(cleanup,()=>{apply();cleanup()})
+ }catch{apply();cleanup()}
+}
+})()
 </script></html>
