@@ -2,10 +2,16 @@
 <html lang="en"><meta charset="utf-8">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex,nofollow,noimageindex,nosnippet">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'sha256-ElE0YCrt0Gi5Kqdpmdk5Hht3fLXuywpSy5g3xGq6T5g=' 'sha256-/iRPlQJezvNoaDDfuvNrgOPsuCybuxQOOKcy9nFA0sY=' 'sha256-rrQnNUHxBQgo/EJ7vdUAGBhJUhuXuhGCXArd2zAD81A=' 'sha256-C4D0VM+y3Oa6q1tJ4GB2xoi4SADoX4tg7hJ875SOeZw=' 'sha256-Eb3uEFqbgOgK4xBHTbUmdWQjBwi8bIBKN/8li//BrrY=' 'sha256-8nIaN2rRmSWPIEMfT1uvzmXgF+kOcrGVVORhYI0mne4=' 'sha256-HU8qEcRbyTxPXPgxBrfvkpp4oP0TQq8fy/cU+RvwPJk=' 'sha256-mzx53dvvBaMWgVJbq2Q4CuSwcs3tNPKUl7PzRPdj6T0=' 'sha256-qxNHHFoKkHsQx1VJW1Cl1187ccBNwKYEVuNY93euEQg=' 'sha256-72HiZPaHZQZ2abCaXwmuCpjig6Nr95GFwS8MFqqSGo8='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-normal.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-italic.woff2"><title>Gather — Wedding planning</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; font-src 'self'; script-src 'sha256-L75Ks9MqdsD4nms8y/E7hixr+zhDgNqcd0q93daBLkM=' 'sha256-/iRPlQJezvNoaDDfuvNrgOPsuCybuxQOOKcy9nFA0sY=' 'sha256-rrQnNUHxBQgo/EJ7vdUAGBhJUhuXuhGCXArd2zAD81A=' 'sha256-C4D0VM+y3Oa6q1tJ4GB2xoi4SADoX4tg7hJ875SOeZw=' 'sha256-Eb3uEFqbgOgK4xBHTbUmdWQjBwi8bIBKN/8li//BrrY=' 'sha256-8nIaN2rRmSWPIEMfT1uvzmXgF+kOcrGVVORhYI0mne4=' 'sha256-HU8qEcRbyTxPXPgxBrfvkpp4oP0TQq8fy/cU+RvwPJk=' 'sha256-mzx53dvvBaMWgVJbq2Q4CuSwcs3tNPKUl7PzRPdj6T0=' 'sha256-qxNHHFoKkHsQx1VJW1Cl1187ccBNwKYEVuNY93euEQg=' 'sha256-R2JyCTK0DPC02hTDmSrqVbyUjHA/GTZR5lYSIS/GoN0='; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-normal.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="cormorant-garamond-latin-600-italic.woff2"><title>Gather — Wedding planning</title>
 <script>
 function ivory(){return document.documentElement.classList.contains('ivory')}
-try{document.documentElement.classList.toggle('ivory',localStorage.getItem('gather-theme')==='ivory')}catch{}
+const gatherLight=matchMedia('(prefers-color-scheme: light)')
+let gatherOverride=null
+try{const saved=localStorage.getItem('gather-theme');if(saved==='ivory'||saved==='midnight')gatherOverride=saved}catch{}
+function syncGatherTheme(){
+ document.documentElement.classList.toggle('ivory',gatherOverride?gatherOverride==='ivory':gatherLight.matches)
+}
+syncGatherTheme()
 </script><style>
 *{box-sizing:border-box}html{scroll-behavior:smooth;background:#21182e;color:#fff8ef;font:15px Arial,sans-serif}body{margin:0;overflow-x:hidden}a,button{color:inherit;text-decoration:none;font:inherit;cursor:pointer}button{border:none;background:none}a,button{transition:.25s}a:hover,button:hover{color:#dbbdff;transform:translateY(-2px)}
 header,nav,.controls,footer,.brand,.cta,.actions{display:flex;align-items:center}header,footer{width:min(90%,1180px);margin:auto;justify-content:space-between;height:84px}nav{gap:32px;font-size:14px;color:#ecdfed}.brand{font-size:25px;letter-spacing:-1.1px;font-weight:600;gap:9px}.brand svg{width:32px;fill:#cfb3ff}.cta{background:#f7f4ff;color:#181322;padding:13px 21px;border-radius:30px;gap:14px;font-weight:500;justify-content:center}.cta:hover{background:#dfccff;color:#120c1d;box-shadow:0 0 28px #bc92ff42}nav .cta{padding:10px 17px}
@@ -988,7 +994,21 @@ header #theme svg{width:18px;flex:none}
 </style><script>
 (()=>{const b=document.getElementById('theme')
 function label(){b.title='Switch to '+(ivory()?'dark':'light')+' mode';b.setAttribute('aria-label',b.title);b.querySelector('span').textContent=ivory()?'Dark mode':'Light mode'}
-label();function change(){document.documentElement.classList.toggle('ivory');label();try{localStorage.setItem('gather-theme',ivory()?'ivory':'midnight')}catch{}window.dispatchEvent(new Event('resize'))}
+function refreshTheme(){
+ syncGatherTheme()
+ label()
+ window.dispatchEvent(new Event('resize'))
+}
+function followDevice(){if(!gatherOverride&&ivory()!==gatherLight.matches)refreshTheme()}
+if(gatherLight.addEventListener)gatherLight.addEventListener('change',followDevice)
+else gatherLight.addListener?.(followDevice)
+followDevice()
+label()
+function change(){
+ gatherOverride=ivory()?'midnight':'ivory'
+ try{localStorage.setItem('gather-theme',gatherOverride)}catch{}
+ refreshTheme()
+}
 const root=document.documentElement
 let busy=false
 b.onclick=()=>{
