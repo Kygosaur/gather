@@ -1,0 +1,12 @@
+.env
+.env.*
+*.pem
+*.p12
+*.pfx
+*.key
+*.sqlite*
+*.sql
+*.log
+*.zip
+Gather-Review.html
+node_modules/
